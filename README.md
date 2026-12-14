@@ -27,7 +27,7 @@ learning-c/   linux/   desktop-ricing/   game-dev/   rhythm-mechanics/
 
 ### `./contact.sh`
 
-Ask me about what I'm learning, my rhythm game, or my Linux experiments. Reach me at `<add email or site>`.
+Ask me about what I'm learning, my rhythm game, or my Linux experiments. Reach me at `I dont have right now a email sry`.
 
 ---
 
